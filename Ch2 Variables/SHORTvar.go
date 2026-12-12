@@ -11,4 +11,4 @@ func main () {
 	// fmt.Println(temperature)
 	congrats := "Happy B'Day"
 	fmt.Println(congrats)
-}
+	fmt.Printf("the type is %T\n", congrats)  //THIS RETURNS THE TYPE of it
