@@ -12,3 +12,6 @@ func main () {
 // . uint
 // . float64
 // . complex128
+//to convert the data type -
+//tempint := 8
+//tempfloat := float64(tempint)
